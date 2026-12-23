@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Danial-Medical-Center</title>
+    <meta
+      name="description"
+      content="Offline-capable Community Healthcare Clinic & Pharmacy ICT Portal with encrypted local database storage, role-based dashboards, e-prescriptions, pharmacy storefront, and financial analytics."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <!-- Custom Medical Cursor (Desktop) -->
+    <div id="med-cursor-dot" class="med-cursor-dot" aria-hidden="true"></div>
+    <div id="med-cursor-ring" class="med-cursor-ring" aria-hidden="true"></div>
+
+    <div id="toast-container" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+    <!-- AUTHENTICATION & REGISTRATION PORTAL -->
+    <section id="auth-view" class="auth-shell">
+      <!-- Animated Medical Background (DNA + Doctor/Rx Icons) -->
+      <div class="medical-ambient-bg" aria-hidden="true">
+        <svg class="dna-ambient-svg" viewBox="0 0 220 900" fill="none">
+          <path class="dna-strand dna-strand-a" d="M40 20 C180 110, 40 200, 180 290 C40 380, 180 470, 40 560 C180 650, 40 740, 180 860" />
+          <path class="dna-strand dna-strand-b" d="M180 20 C40 110, 180 200, 40 290 C180 380, 40 470, 180 560 C40 650, 180 740, 40 860" />
+          <g class="dna-rungs">
+            <line x1="78" y1="65" x2="142" y2="65" />
+            <line x1="65" y1="155" x2="155" y2="155" />
+            <line x1="78" y1="245" x2="142" y2="245" />
+            <line x1="65" y1="335" x2="155" y2="335" />
+            <line x1="78" y1="425" x2="142" y2="425" />
+            <line x1="65" y1="515" x2="155" y2="515" />
+            <line x1="78" y1="605" x2="142" y2="605" />
+            <line x1="65" y1="695" x2="155" y2="695" />
+            <line x1="78" y1="785" x2="142" y2="785" />
+          </g>
+        </svg>
+
+        <div class="floating-med-icon icon-capsule">💊</div>
+        <div class="floating-med-icon icon-stethoscope">🩺</div>
+        <div class="floating-med-icon icon-heart">🫀</div>
+        <div class="floating-med-icon icon-cross">✚</div>
+      </div>
+
+      <div class="auth-container">
+        <div class="auth-info-panel">
+          <div class="auth-top-utility">
+            <span class="live-pulse-badge"><span class="pulse-dot"></span> 24/7 Clinical &amp; Emergency Ready</span>
+            <button type="button" id="btn-toggle-theme-auth" class="btn btn-outline btn-sm">
+              🌙 Dark Mode
+            </button>
+          </div>
+
+          <div class="brand-lockup">
+            <div class="brand-mark dna-pulse-mark" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 5v14M5 12h14" />
+              </svg>
+            </div>
+            <div>
+              <h1 class="brand-title">Danial-Medical-Center</h1>
+              <p class="brand-subtitle">Community Healthcare Clinic &amp; Pharmacy ICT Portal</p>
+            </div>
+          </div>
+
+          <p class="auth-lead">
+            Integrated clinical records, specialist scheduling, pharmacy dispensing, and double-entry financial tracking engineered for reliable offline operation.
+          </p>
+
+          <!-- Official Medical Helpline Strip on Auth -->
+          <div class="helpline-strip">
+            <div>
+              <div class="helpline-label">Official Medical Desk &amp; Emergency</div>
+              <div class="helpline-numbers mono">+92-51-5550101 · +92-300-5550199</div>
+            </div>
+            <a href="tel:+92515550101" class="btn btn-primary btn-sm">📞 Call Desk</a>
+          </div>
+
+          <button type="button" id="btn-guest-login" class="btn btn-secondary btn-full">
+            Continue as Guest Patient (0% Member Discount)
+          </button>
+
+          <div class="auth-db-restore">
+            <span class="text-muted-sm">Restoring from another workstation?</span>
+            <button type="button" id="btn-auth-load-db" class="btn btn-ghost-sm">
+              Load Database File (.clinicdb)
+            </button>
+          </div>
+        </div>
+
+        <div class="auth-card">
+          <div class="segmented-tabs" role="tablist" aria-label="Authentication mode">
+            <button type="button" role="tab" id="tab-signin" class="segmented-tab is-active" aria-selected="true" data-auth-tab="signin">
+              Sign In
+            </button>
+            <button type="button" role="tab" id="tab-register" class="segmented-tab" aria-selected="false" data-auth-tab="register">
+              Patient Registration
+            </button>
+          </div>
+
+          <form id="signin-form" class="auth-form" novalidate>
+            <div class="form-header">
+              <h2>Portal Sign In</h2>
+              <p>Credentials are verified locally using pure-JS SHA-256 hashing.</p>
+            </div>
+            <div id="signin-error" class="inline-alert inline-alert-error hidden" role="alert"></div>
+            <div class="form-group">
+              <label for="signin-username">Username or Email</label>
+              <input id="signin-username" type="text" autocomplete="username" placeholder="e.g. Danial, patient" required />
+            </div>
+            <div class="form-group">
+              <label for="signin-password">Password</label>
+              <input id="signin-password" type="password" autocomplete="current-password" placeholder="Enter password" required />
+            </div>
+            <div class="auth-form-meta-row">
+              <button type="button" id="btn-open-forgot-password" class="btn-link-inline">
+                Forgot Password? (Email OTP Reset)
+              </button>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Sign In to Portal</button>
+          </form>
+
+          <form id="register-form" class="auth-form hidden" novalidate>
+            <div class="form-header">
+              <h2>Register New Patient Account</h2>
+              <p>Registered patients automatically receive a 10% discount on all consultations and pharmacy items.</p>
+            </div>
+            <div id="register-error" class="inline-alert inline-alert-error hidden" role="alert"></div>
+            <div class="form-group">
+              <label for="reg-fullname">Full Name</label>
+              <input id="reg-fullname" type="text" placeholder="e.g. Zara Mansoor" required />
+            </div>
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="reg-username">Username</label>
+                <input id="reg-username" type="text" placeholder="e.g. zaramansoor" required />
+              </div>
+              <div class="form-group">
+                <label for="reg-email">Email (for Password Reset)</label>
+                <input id="reg-email" type="email" placeholder="patient@example.com" required />
+              </div>
+            </div>
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="reg-phone">Phone / WhatsApp</label>
+                <input id="reg-phone" type="tel" placeholder="+92-300-1234567" required />
+              </div>
+              <div class="form-group">
+                <label for="reg-gender">Gender</label>
+                <select id="reg-gender" required>
+                  <option value="">Select gender...</option>
+                  <option value="Female">Female</option>
+                  <option value="Male">Male</option>
+                  <option value="Other">Other</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="reg-dob">Date of Birth</label>
+              <input id="reg-dob" type="date" required />
+            </div>
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="reg-password">Password</label>
+                <input id="reg-password" type="password" placeholder="Min. 4 characters" required />
+              </div>
+              <div class="form-group">
+                <label for="reg-confirm">Confirm Password</label>
+                <input id="reg-confirm" type="password" placeholder="Repeat password" required />
+              </div>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Create Patient Account</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- MAIN APPLICATION SHELL -->
+    <div id="portal-view" class="portal-shell hidden">
+      <header class="top-bar">
+        <div class="top-bar-brand">
+          <span class="brand-wordmark">🩺 Danial-Medical-Center</span>
+        </div>
+
+        <nav id="portal-nav" class="top-bar-nav" aria-label="Primary sections"></nav>
+
+        <div class="top-bar-actions">
+          <button type="button" id="btn-toggle-theme-portal" class="btn btn-outline btn-sm" title="Toggle Dark / Light Mode">
+            🌙 Dark
+          </button>
+          <button type="button" id="btn-save-db" class="btn btn-outline btn-sm">
+            Save .clinicdb
+          </button>
+          <button type="button" id="btn-load-db" class="btn btn-outline btn-sm">
+            Load .clinicdb
+          </button>
+          <button type="button" id="btn-sign-out" class="btn btn-primary btn-sm">Sign Out</button>
+        </div>
+      </header>
+
+      <div class="workspace-subbar">
+        <div class="workspace-identity">
+          <span id="current-user-name" class="identity-name"></span>
+          <span class="sep" aria-hidden="true">·</span>
+          <span id="current-user-role" class="identity-role"></span>
+          <span class="sep" aria-hidden="true">·</span>
+          <span id="discount-status-text" class="identity-meta"></span>
+        </div>
+        <div class="workspace-sync">
+          <a href="tel:+92515550101" class="subbar-call-pill">📞 Official Desk: +92-51-5550101</a>
+          <span id="autosave-indicator" class="autosave-text">Encrypted local auto-save active</span>
+        </div>
+      </div>
+
+      <main id="main-content" class="workspace-main">
+        <!-- باقی تمام سیکشنز (admin-analytics, audit-logs, doctors, appointments, pharmacy-store, inventory, clinic-branding, patient-health) آپ کے موجودہ index.html کی طرح رہیں گے -->
+        <!-- appointments سیکشن کے اندر booking-panel کے بعد یہ Official Medical Contacts Banner شامل کریں: -->
+        <div id="patient-official-contacts-banner" class="official-contacts-banner hidden">
+          <div>
+            <strong>Official Medical Center Contact Numbers (Appointment &amp; Emergency Desk)</strong>
+            <p class="text-muted-sm">
+              Main Reception: <span class="mono">+92-51-5550101</span> · Emergency Triage: <span class="mono">+92-300-5550199</span> · Pharmacy Desk: <span class="mono">+92-321-5550198</span>
+            </p>
+          </div>
+          <div class="card-btn-row">
+            <a href="tel:+92515550101" class="btn btn-primary btn-sm">📞 Call Reception</a>
+            <a href="https://wa.me/923005550199" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">WhatsApp Desk</a>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <!-- MODAL: FORGOT PASSWORD (EMAIL OTP VERIFICATION) -->
+    <div id="modal-forgot-password" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-fp-title">
+      <div class="modal-dialog modal-dialog-sm">
+        <div class="modal-header">
+          <h3 id="modal-fp-title">Reset Password via Email OTP</h3>
+          <button type="button" class="btn-icon-close" data-close-modal="modal-forgot-password" aria-label="Close modal">&times;</button>
+        </div>
+        <div class="modal-body">
+          <div id="fp-status" class="inline-alert inline-alert-info">
+            Enter your registered account email (or username) to receive a 6-digit verification code.
+          </div>
+
+          <div id="fp-step-1" class="auth-form">
+            <div class="form-group">
+              <label for="fp-email-or-user">Registered Email or Username</label>
+              <input id="fp-email-or-user" type="text" placeholder="e.g. patient or ayesha@clinic.pk" required />
+            </div>
+            <button type="button" id="btn-fp-send-otp" class="btn btn-primary btn-full">Send Verification Code</button>
+          </div>
+
+          <div id="fp-step-2" class="auth-form hidden">
+            <div class="form-group">
+              <label for="fp-otp-code">6-Digit Email Verification Code</label>
+              <input id="fp-otp-code" type="text" maxlength="6" class="mono" placeholder="123456" />
+            </div>
+            <div class="form-group">
+              <label for="fp-new-password">New Password</label>
+              <input id="fp-new-password" type="password" placeholder="Min. 4 characters" />
+            </div>
+            <div class="form-group">
+              <label for="fp-confirm-password">Confirm New Password</label>
+              <input id="fp-confirm-password" type="password" placeholder="Repeat new password" />
+            </div>
+            <button type="button" id="btn-fp-verify-reset" class="btn btn-primary btn-full">Verify OTP &amp; Reset Password</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
