@@ -6929,7 +6929,6 @@
 
   document.addEventListener("DOMContentLoaded", init);
 })();
-<<<<<<< HEAD
 /* =========================================================
      15. DARK MODE, CUSTOM MEDICAL CURSOR, EMAIL OTP RESET & CALLS
      ========================================================= */
