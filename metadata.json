@@ -1,0 +1,6 @@
+{
+  "name": "Danial-Medical-Center",
+  "description": "Offline-capable Community Healthcare Clinic & Pharmacy ICT Portal with encrypted local database storage, role-based dashboards, e-prescriptions, pharmacy storefront, and financial analytics.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
