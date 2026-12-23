@@ -2889,6 +2889,7 @@ textarea:focus {
     grid-template-columns: 1fr;
   }
 }
+<<<<<<< HEAD
 /* =========================================================
    MEDICAL CENTER VIBE: DARK MODE, CUSTOM CURSOR, DNA & CALLS
    ========================================================= */
@@ -3104,6 +3105,9 @@ textarea:focus {
   font-weight: 600;
   text-decoration: underline;
 }
+=======
+
+>>>>>>> 4f7a75d13c23d87fcd36c69f0d28526b11b01553
 
 
 

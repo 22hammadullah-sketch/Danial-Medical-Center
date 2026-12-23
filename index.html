@@ -1,5 +1,9 @@
 <!doctype html>
+<<<<<<< HEAD
 <html lang="en" data-theme="light">
+=======
+<html lang="en">
+>>>>>>> 4f7a75d13c23d87fcd36c69f0d28526b11b01553
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -8,18 +12,31 @@
       name="description"
       content="Offline-capable Community Healthcare Clinic & Pharmacy ICT Portal with encrypted local database storage, role-based dashboards, e-prescriptions, pharmacy storefront, and financial analytics."
     />
+<<<<<<< HEAD
+=======
+    <meta property="og:title" content="Danial-Medical-Center" />
+    <meta
+      property="og:description"
+      content="Community Healthcare Clinic & Pharmacy ICT Portal with encrypted database storage, specialist directory, e-prescriptions, and financial analytics."
+    />
+    <meta property="og:type" content="website" />
+>>>>>>> 4f7a75d13c23d87fcd36c69f0d28526b11b01553
     <link rel="stylesheet" href="style.css" />
     <script src="app.js" defer></script>
   </head>
   <body>
+<<<<<<< HEAD
     <!-- Custom Medical Cursor (Desktop) -->
     <div id="med-cursor-dot" class="med-cursor-dot" aria-hidden="true"></div>
     <div id="med-cursor-ring" class="med-cursor-ring" aria-hidden="true"></div>
 
+=======
+>>>>>>> 4f7a75d13c23d87fcd36c69f0d28526b11b01553
     <div id="toast-container" class="toast-container" aria-live="polite" aria-atomic="true"></div>
 
     <!-- AUTHENTICATION & REGISTRATION PORTAL -->
     <section id="auth-view" class="auth-shell">
+<<<<<<< HEAD
       <!-- Animated Medical Background (DNA + Doctor/Rx Icons) -->
       <div class="medical-ambient-bg" aria-hidden="true">
         <svg class="dna-ambient-svg" viewBox="0 0 220 900" fill="none">
@@ -56,6 +73,13 @@
           <div class="brand-lockup">
             <div class="brand-mark dna-pulse-mark" aria-hidden="true">
               <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+=======
+      <div class="auth-container">
+        <div class="auth-info-panel">
+          <div class="brand-lockup">
+            <div class="brand-mark" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+>>>>>>> 4f7a75d13c23d87fcd36c69f0d28526b11b01553
                 <path d="M12 5v14M5 12h14" />
               </svg>
             </div>
@@ -69,6 +93,7 @@
             Integrated clinical records, specialist scheduling, pharmacy dispensing, and double-entry financial tracking engineered for reliable offline operation.
           </p>
 
+<<<<<<< HEAD
           <!-- Official Medical Helpline Strip on Auth -->
           <div class="helpline-strip">
             <div>
@@ -81,6 +106,79 @@
           <button type="button" id="btn-guest-login" class="btn btn-secondary btn-full">
             Continue as Guest Patient (0% Member Discount)
           </button>
+=======
+          <!--<div class="demo-access-box">
+            <div class="section-label-row">
+              <h2 class="panel-heading">One-Click Quick Demo Login</h2>
+              <span class="text-muted-sm">SHA-256 Secured</span>
+            </div>
+            <div class="quick-demo-grid">
+              <button type="button" class="btn btn-demo" data-demo-role="admin">
+                <span class="demo-role-title">Admin</span>
+                <span class="demo-role-creds">admin / admin123</span>
+              </button>
+              <button type="button" class="btn btn-demo" data-demo-role="doctor">
+                <span class="demo-role-title">Doctor</span>
+                <span class="demo-role-creds">doctor / doc123</span>
+              </button>
+              <button type="button" class="btn btn-demo" data-demo-role="pharmacist">
+                <span class="demo-role-title">Pharmacist</span>
+                <span class="demo-role-creds">pharma / pharma123</span>
+              </button>
+              <button type="button" class="btn btn-demo" data-demo-role="patient">
+                <span class="demo-role-title">Patient (10% Off)</span>
+                <span class="demo-role-creds">patient / pat123</span>
+              </button>
+            </div>-->
+            <button type="button" id="btn-guest-login" class="btn btn-secondary btn-full">
+              Continue as Guest Patient (0% Member Discount)
+            </button>
+          </div>
+
+         <!-- 
+	<div class="credentials-reference">
+            <h3 class="panel-subheading">Pre-Loaded Demo Credentials</h3>
+            <div class="table-scroll">
+              <table class="mini-table">
+                <thead>
+                  <tr>
+                    <th>Role</th>
+                    <th>Username</th>
+                    <th>Password</th>
+                    <th>Access Scope</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Admin</td>
+                    <td class="mono">admin</td>
+                    <td class="mono">admin123</td>
+                    <td>Analytics, P&amp;L Chart, Doctors, Audit Logs</td>
+                  </tr>
+                  <tr>
+                    <td>Doctor</td>
+                    <td class="mono">doctor</td>
+                    <td class="mono">doc123</td>
+                    <td>Appointments, E-Prescriptions, Doctors</td>
+                  </tr>
+                  <tr>
+                    <td>Pharmacist</td>
+                    <td class="mono">pharma</td>
+                    <td class="mono">pharma123</td>
+                    <td>Stock, Wholesale Costs, Restock Ledger</td>
+                  </tr>
+                  <tr>
+                    <td>Patient</td>
+                    <td class="mono">patient</td>
+                    <td class="mono">pat123</td>
+                    <td>10% Member Discount, Bookings, Pharmacy</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+	-->
+>>>>>>> 4f7a75d13c23d87fcd36c69f0d28526b11b01553
 
           <div class="auth-db-restore">
             <span class="text-muted-sm">Restoring from another workstation?</span>
@@ -92,10 +190,31 @@
 
         <div class="auth-card">
           <div class="segmented-tabs" role="tablist" aria-label="Authentication mode">
+<<<<<<< HEAD
             <button type="button" role="tab" id="tab-signin" class="segmented-tab is-active" aria-selected="true" data-auth-tab="signin">
               Sign In
             </button>
             <button type="button" role="tab" id="tab-register" class="segmented-tab" aria-selected="false" data-auth-tab="register">
+=======
+            <button
+              type="button"
+              role="tab"
+              id="tab-signin"
+              class="segmented-tab is-active"
+              aria-selected="true"
+              data-auth-tab="signin"
+            >
+              Sign In
+            </button>
+            <button
+              type="button"
+              role="tab"
+              id="tab-register"
+              class="segmented-tab"
+              aria-selected="false"
+              data-auth-tab="register"
+            >
+>>>>>>> 4f7a75d13c23d87fcd36c69f0d28526b11b01553
               Patient Registration
             </button>
           </div>
@@ -107,6 +226,7 @@
             </div>
             <div id="signin-error" class="inline-alert inline-alert-error hidden" role="alert"></div>
             <div class="form-group">
+<<<<<<< HEAD
               <label for="signin-username">Username or Email</label>
               <input id="signin-username" type="text" autocomplete="username" placeholder="e.g. Danial, patient" required />
             </div>
@@ -118,6 +238,26 @@
               <button type="button" id="btn-open-forgot-password" class="btn-link-inline">
                 Forgot Password? (Email OTP Reset)
               </button>
+=======
+              <label for="signin-username">Username</label>
+              <input
+                id="signin-username"
+                type="text"
+                autocomplete="username"
+                placeholder="e.g. admin, doctor, pharma, patient"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="signin-password">Password</label>
+              <input
+                id="signin-password"
+                type="password"
+                autocomplete="current-password"
+                placeholder="Enter password"
+                required
+              />
+>>>>>>> 4f7a75d13c23d87fcd36c69f0d28526b11b01553
             </div>
             <button type="submit" class="btn btn-primary btn-full">Sign In to Portal</button>
           </form>
@@ -138,14 +278,24 @@
                 <input id="reg-username" type="text" placeholder="e.g. zaramansoor" required />
               </div>
               <div class="form-group">
+<<<<<<< HEAD
                 <label for="reg-email">Email (for Password Reset)</label>
                 <input id="reg-email" type="email" placeholder="patient@example.com" required />
+=======
+                <label for="reg-phone">Phone / WhatsApp</label>
+                <input id="reg-phone" type="tel" placeholder="+92-300-1234567" required />
+>>>>>>> 4f7a75d13c23d87fcd36c69f0d28526b11b01553
               </div>
             </div>
             <div class="form-row-2">
               <div class="form-group">
+<<<<<<< HEAD
                 <label for="reg-phone">Phone / WhatsApp</label>
                 <input id="reg-phone" type="tel" placeholder="+92-300-1234567" required />
+=======
+                <label for="reg-dob">Date of Birth</label>
+                <input id="reg-dob" type="date" required />
+>>>>>>> 4f7a75d13c23d87fcd36c69f0d28526b11b01553
               </div>
               <div class="form-group">
                 <label for="reg-gender">Gender</label>
@@ -157,10 +307,13 @@
                 </select>
               </div>
             </div>
+<<<<<<< HEAD
             <div class="form-group">
               <label for="reg-dob">Date of Birth</label>
               <input id="reg-dob" type="date" required />
             </div>
+=======
+>>>>>>> 4f7a75d13c23d87fcd36c69f0d28526b11b01553
             <div class="form-row-2">
               <div class="form-group">
                 <label for="reg-password">Password</label>
@@ -181,12 +334,17 @@
     <div id="portal-view" class="portal-shell hidden">
       <header class="top-bar">
         <div class="top-bar-brand">
+<<<<<<< HEAD
           <span class="brand-wordmark">🩺 Danial-Medical-Center</span>
+=======
+          <span class="brand-wordmark">Danial-Medical-Center</span>
+>>>>>>> 4f7a75d13c23d87fcd36c69f0d28526b11b01553
         </div>
 
         <nav id="portal-nav" class="top-bar-nav" aria-label="Primary sections"></nav>
 
         <div class="top-bar-actions">
+<<<<<<< HEAD
           <button type="button" id="btn-toggle-theme-portal" class="btn btn-outline btn-sm" title="Toggle Dark / Light Mode">
             🌙 Dark
           </button>
@@ -195,6 +353,23 @@
           </button>
           <button type="button" id="btn-load-db" class="btn btn-outline btn-sm">
             Load .clinicdb
+=======
+          <button
+            type="button"
+            id="btn-save-db"
+            class="btn btn-outline btn-sm"
+            title="Export encrypted database snapshot (.clinicdb)"
+          >
+            Save Encrypted Database File (.clinicdb)
+          </button>
+          <button
+            type="button"
+            id="btn-load-db"
+            class="btn btn-outline btn-sm"
+            title="Restore database from an exported .clinicdb file"
+          >
+            Load Database File (.clinicdb)
+>>>>>>> 4f7a75d13c23d87fcd36c69f0d28526b11b01553
           </button>
           <button type="button" id="btn-sign-out" class="btn btn-primary btn-sm">Sign Out</button>
         </div>
@@ -209,11 +384,46 @@
           <span id="discount-status-text" class="identity-meta"></span>
         </div>
         <div class="workspace-sync">
+<<<<<<< HEAD
           <a href="tel:+92515550101" class="subbar-call-pill">📞 Official Desk: +92-51-5550101</a>
+=======
+          <label
+            id="quick-med-reminder-toggle-wrap"
+            class="switch-control switch-control-sm hidden"
+            for="toggle-med-reminders-quick"
+            title="Enable or disable scheduled medication reminders"
+          >
+            <input type="checkbox" id="toggle-med-reminders-quick" role="switch" aria-checked="false" />
+            <span class="switch-track" aria-hidden="true">
+              <span class="switch-thumb"></span>
+            </span>
+            <span class="switch-label">Medication Reminders</span>
+          </label>
+          <button
+            type="button"
+            id="med-reminder-badge-btn"
+            class="med-reminder-badge-btn hidden"
+            title="View due medication reminders"
+          >
+            <span id="med-reminder-badge-text">Medication Due</span>
+          </button>
+          <div id="db-export-reminder-prompt" class="db-export-reminder hidden" role="status">
+            <span id="db-export-reminder-text" class="db-export-reminder-text">Backup reminder: &gt;7 days since last .clinicdb export</span>
+            <button type="button" id="btn-prompt-export-db" class="db-export-reminder-action">Export now</button>
+            <button
+              type="button"
+              id="btn-dismiss-export-reminder"
+              class="db-export-reminder-dismiss"
+              aria-label="Dismiss database backup reminder"
+              title="Dismiss for this session"
+            >&times;</button>
+          </div>
+>>>>>>> 4f7a75d13c23d87fcd36c69f0d28526b11b01553
           <span id="autosave-indicator" class="autosave-text">Encrypted local auto-save active</span>
         </div>
       </div>
 
+<<<<<<< HEAD
       <main id="main-content" class="workspace-main">
         <!-- باقی تمام سیکشنز (admin-analytics, audit-logs, doctors, appointments, pharmacy-store, inventory, clinic-branding, patient-health) آپ کے موجودہ index.html کی طرح رہیں گے -->
         <!-- appointments سیکشن کے اندر booking-panel کے بعد یہ Official Medical Contacts Banner شامل کریں: -->
@@ -272,3 +482,1094 @@
     </div>
   </body>
 </html>
+=======
+      <div id="med-reminder-alert-banner" class="med-reminder-alert-banner hidden" role="status" aria-live="polite">
+        <div class="med-reminder-alert-content">
+          <strong id="med-reminder-alert-title">Medication Reminder Due</strong>
+          <span id="med-reminder-alert-details" class="text-muted-sm"></span>
+        </div>
+        <div class="med-reminder-alert-actions">
+          <button type="button" id="btn-banner-mark-taken" class="btn btn-primary btn-sm">Mark Taken</button>
+          <button type="button" id="btn-banner-view-reminders" class="btn btn-outline btn-sm">View Schedule</button>
+          <button type="button" id="btn-banner-dismiss-alert" class="btn btn-ghost-sm">Dismiss</button>
+        </div>
+      </div>
+
+      <main id="main-content" class="workspace-main">
+        <!-- SECTION: ADMIN FINANCIAL ANALYTICS & LEDGER -->
+        <section id="section-admin-analytics" class="portal-section hidden">
+          <div class="section-header">
+            <div>
+              <h2>Financial Analytics &amp; Transaction Ledger</h2>
+              <p>Real-time clinic income, wholesale inventory expenditure, net profitability, and patient growth.</p>
+            </div>
+          </div>
+
+          <div class="kpi-grid">
+            <article class="kpi-card">
+              <span class="kpi-label">Total Sales Income</span>
+              <strong id="kpi-income" class="kpi-value tabular-nums">Rs. 0</strong>
+              <span id="kpi-income-count" class="kpi-meta tabular-nums">0 transactions</span>
+            </article>
+            <article class="kpi-card">
+              <span class="kpi-label">Total Stock Purchase Costs</span>
+              <strong id="kpi-expenses" class="kpi-value tabular-nums">Rs. 0</strong>
+              <span id="kpi-expense-count" class="kpi-meta tabular-nums">0 restock orders</span>
+            </article>
+            <article class="kpi-card">
+              <span class="kpi-label">Net Profit / Loss</span>
+              <strong id="kpi-net" class="kpi-value tabular-nums">Rs. 0</strong>
+              <span id="kpi-net-state" class="kpi-meta">Balanced</span>
+            </article>
+            <article class="kpi-card">
+              <span class="kpi-label">Registered Patients</span>
+              <strong id="kpi-patients" class="kpi-value tabular-nums">0</strong>
+              <span id="kpi-appointments-count" class="kpi-meta tabular-nums">0 appointments logged</span>
+            </article>
+          </div>
+
+          <div class="panel-card chart-panel">
+            <div class="panel-header-row">
+              <div>
+                <h3>Profit &amp; Loss Overview (HTML5 Canvas)</h3>
+                <p class="text-muted-sm">Live comparison of Sales Income, Stock Purchase Costs, and Net Profit/Loss in PKR (Rs.).</p>
+              </div>
+              <div class="chart-legend">
+                <span class="legend-item"><span class="legend-swatch swatch-income"></span>Sales Income</span>
+                <span class="legend-item"><span class="legend-swatch swatch-cost"></span>Purchase Costs</span>
+                <span class="legend-item"><span class="legend-swatch swatch-net"></span>Net Profit / Loss</span>
+              </div>
+            </div>
+            <div class="canvas-wrapper">
+              <canvas id="profit-loss-canvas" aria-label="Profit and Loss bar chart"></canvas>
+            </div>
+          </div>
+
+          <div class="panel-card">
+            <div class="panel-header-row">
+              <div>
+                <h3>Sales &amp; Purchase Transaction Ledger</h3>
+                <p class="text-muted-sm">Chronological financial entries from pharmacy sales, consultations, and supplier restocks.</p>
+              </div>
+              <div class="toolbar-controls">
+                <input
+                  type="search"
+                  id="ledger-search"
+                  class="input-compact"
+                  placeholder="Search description or actor..."
+                  aria-label="Search transaction ledger"
+                />
+                <div class="segmented-tabs segmented-tabs-sm" id="ledger-filter-tabs">
+                  <button type="button" class="segmented-tab is-active" data-ledger-filter="ALL">All</button>
+                  <button type="button" class="segmented-tab" data-ledger-filter="SALE">Sales Income</button>
+                  <button type="button" class="segmented-tab" data-ledger-filter="PURCHASE">Purchases</button>
+                </div>
+              </div>
+            </div>
+            <div class="table-scroll">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Date &amp; Time</th>
+                    <th>Type</th>
+                    <th>Description</th>
+                    <th>Recorded By</th>
+                    <th class="text-right">Amount (Rs.)</th>
+                  </tr>
+                </thead>
+                <tbody id="ledger-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION: SYSTEM SECURITY AUDIT LOGS -->
+        <section id="section-audit-logs" class="portal-section hidden">
+          <div class="section-header">
+            <div>
+              <h2>System Security Audit Log</h2>
+              <p>Immutable chronological record of logins, registrations, clinical edits, stock changes, and database operations.</p>
+            </div>
+            <div class="toolbar-controls">
+              <input
+                type="search"
+                id="audit-search"
+                class="input-compact"
+                placeholder="Filter by user, action, or detail..."
+                aria-label="Search audit log"
+              />
+              <select id="audit-severity-filter" class="select-compact" aria-label="Filter by severity">
+                <option value="ALL">All Events</option>
+                <option value="INFO">Standard Events</option>
+                <option value="SECURITY">Security &amp; Auth</option>
+                <option value="WARNING">Warnings &amp; Denials</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="panel-card">
+            <div class="table-scroll">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Timestamp</th>
+                    <th>Actor</th>
+                    <th>Role</th>
+                    <th>Action</th>
+                    <th>Details</th>
+                    <th>Category</th>
+                  </tr>
+                </thead>
+                <tbody id="audit-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION: DOCTORS DIRECTORY -->
+        <section id="section-doctors" class="portal-section hidden">
+          <div class="section-header">
+            <div>
+              <h2>Specialist Doctors Directory</h2>
+              <p id="doctors-subtitle">Browse qualified specialists, experience, and transparent consultation fees.</p>
+            </div>
+            <div class="toolbar-controls">
+              <input
+                type="search"
+                id="doctor-search"
+                class="input-compact"
+                placeholder="Search name, degree, specialty..."
+                aria-label="Search doctors"
+              />
+              <select id="doctor-specialty-filter" class="select-compact" aria-label="Filter by specialty">
+                <option value="ALL">All Specialties</option>
+              </select>
+              <button type="button" id="btn-add-doctor" class="btn btn-primary hidden">
+                + Add Specialist Doctor
+              </button>
+            </div>
+          </div>
+
+          <div id="doctors-grid" class="cards-grid"></div>
+        </section>
+
+        <!-- SECTION: APPOINTMENTS & E-PRESCRIPTION MODULE -->
+        <section id="section-appointments" class="portal-section hidden">
+          <div class="section-header">
+            <div>
+              <h2 id="appointments-heading">Appointments &amp; E-Prescriptions</h2>
+              <p id="appointments-subtitle">Manage specialist consultations, digital diagnoses, receipts, and reminders.</p>
+            </div>
+            <div class="toolbar-controls">
+              <input
+                type="search"
+                id="appointment-search"
+                class="input-compact"
+                placeholder="Search patient or doctor..."
+                aria-label="Search appointments"
+              />
+              <div class="segmented-tabs segmented-tabs-sm" id="appointment-filter-tabs">
+                <button type="button" class="segmented-tab is-active" data-appt-filter="ALL">All</button>
+                <button type="button" class="segmented-tab" data-appt-filter="Scheduled">Scheduled</button>
+                <button type="button" class="segmented-tab" data-appt-filter="Completed">Completed</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Patient / Guest Booking Form -->
+          <div id="patient-booking-panel" class="panel-card hidden">
+            <div class="panel-header-row">
+              <div>
+                <h3>Book a Specialist Consultation</h3>
+                <p id="booking-discount-note" class="text-muted-sm"></p>
+              </div>
+            </div>
+            <form id="booking-form" class="booking-form-grid" novalidate>
+              <div class="form-group">
+                <label for="book-doctor">Specialist Doctor</label>
+                <select id="book-doctor" required></select>
+              </div>
+              <div class="form-group">
+                <label for="book-date">Preferred Date</label>
+                <input id="book-date" type="date" required />
+              </div>
+              <div class="form-group">
+                <label for="book-time">Time Slot</label>
+                <select id="book-time" required>
+                  <option value="09:30 AM">09:30 AM</option>
+                  <option value="11:00 AM">11:00 AM</option>
+                  <option value="02:00 PM">02:00 PM</option>
+                  <option value="04:30 PM">04:30 PM</option>
+                  <option value="06:30 PM">06:30 PM</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="book-patient-name">Patient Name</label>
+                <input id="book-patient-name" type="text" placeholder="Full name" required />
+              </div>
+              <div class="form-group">
+                <label for="book-patient-phone">WhatsApp / Phone</label>
+                <input id="book-patient-phone" type="tel" placeholder="+92-300-0000000" required />
+              </div>
+              <div class="form-group">
+                <label for="book-patient-dob">Date of Birth</label>
+                <input id="book-patient-dob" type="date" required />
+              </div>
+              <div class="form-group">
+                <label for="book-patient-gender">Gender</label>
+                <select id="book-patient-gender" required>
+                  <option value="">Select gender...</option>
+                  <option value="Female">Female</option>
+                  <option value="Male">Male</option>
+                  <option value="Other">Other</option>
+                </select>
+              </div>
+              <div class="form-group booking-reason-group">
+                <label for="book-reason">Symptoms / Reason for Visit</label>
+                <input id="book-reason" type="text" placeholder="Brief description of symptoms" required />
+              </div>
+
+              <div class="booking-summary-bar">
+                <div class="booking-fee-breakdown">
+                  <span>Base Fee: <strong id="book-fee-base" class="tabular-nums">Rs. 0</strong></span>
+                  <span class="sep" aria-hidden="true">·</span>
+                  <span>Discount: <strong id="book-fee-discount" class="tabular-nums">Rs. 0 (0%)</strong></span>
+                  <span class="sep" aria-hidden="true">·</span>
+                  <span>Payable Total: <strong id="book-fee-total" class="tabular-nums text-accent">Rs. 0</strong></span>
+                </div>
+                <button type="submit" class="btn btn-primary">Confirm Booking &amp; Generate Receipt</button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Side-by-Side Monthly Calendar & Adjacent Day Details -->
+          <div class="calendar-split-layout">
+            <div class="panel-card calendar-panel">
+              <div class="calendar-header-row">
+                <div>
+                  <h3 id="calendar-month-label">November 2026</h3>
+                  <p class="text-muted-sm">Click any date cell to inspect consultations in the adjacent panel.</p>
+                </div>
+                <div class="calendar-nav-group" role="group" aria-label="Calendar month navigation">
+                  <button type="button" class="btn btn-outline btn-sm" data-cal-nav="prev">Previous</button>
+                  <button type="button" class="btn btn-secondary btn-sm" data-cal-nav="today">Today</button>
+                  <button type="button" class="btn btn-outline btn-sm" data-cal-nav="next">Next</button>
+                </div>
+              </div>
+
+              <div class="calendar-weekdays" aria-hidden="true">
+                <span>Sun</span>
+                <span>Mon</span>
+                <span>Tue</span>
+                <span>Wed</span>
+                <span>Thu</span>
+                <span>Fri</span>
+                <span>Sat</span>
+              </div>
+
+              <div id="appointments-calendar-grid" class="calendar-grid" role="grid" aria-label="Monthly consultations calendar"></div>
+
+              <div class="calendar-legend-bar">
+                <span class="status-label status-warning">Scheduled</span>
+                <span class="status-label status-success">Completed</span>
+                <span class="text-muted-sm">Counts reflect active search &amp; status filters</span>
+              </div>
+            </div>
+
+            <aside class="panel-card day-details-panel" aria-label="Selected day consultations">
+              <div class="panel-header-row">
+                <div>
+                  <h3 id="selected-day-title">Selected Date</h3>
+                  <p id="selected-day-count" class="text-muted-sm tabular-nums">0 consultations</p>
+                </div>
+                <button type="button" id="btn-book-selected-date" class="btn btn-outline btn-sm hidden">
+                  Book This Date
+                </button>
+              </div>
+              <div id="selected-day-appointments" class="appointments-stack"></div>
+            </aside>
+          </div>
+
+          <div class="panel-card">
+            <div class="panel-header-row">
+              <div>
+                <h3 id="appointments-list-title">Consultation Queue &amp; Prescriptions</h3>
+              </div>
+            </div>
+            <div id="appointments-list" class="appointments-stack"></div>
+          </div>
+        </section>
+
+        <!-- SECTION: PATIENT ONLINE PHARMACY STOREFRONT -->
+        <section id="section-pharmacy-store" class="portal-section hidden">
+          <div class="section-header">
+            <div>
+              <h2>Community Pharmacy Storefront</h2>
+              <p id="store-discount-banner">Direct pharmacy dispensing with instant digital receipts.</p>
+            </div>
+            <div class="store-search-wrap">
+              <div class="toolbar-controls">
+                <input
+                  type="search"
+                  id="store-search"
+                  class="input-compact"
+                  placeholder="Search medicines or items..."
+                  aria-label="Search pharmacy store"
+                />
+                <select id="store-category-filter" class="select-compact" aria-label="Filter pharmacy category">
+                  <option value="ALL">All Categories</option>
+                </select>
+              </div>
+              <div
+                id="store-recent-searches"
+                class="recent-searches-bar hidden"
+                aria-label="Recent medicine search history"
+              ></div>
+            </div>
+          </div>
+
+          <div
+            id="store-category-visual-nav"
+            class="category-visual-nav"
+            aria-label="Browse pharmacy by medication category"
+          ></div>
+
+          <div class="store-layout">
+            <div id="store-products-grid" class="store-grid"></div>
+
+            <aside class="cart-panel" aria-label="Shopping cart">
+              <div class="cart-header">
+                <h3>Dispensing Cart</h3>
+                <button type="button" id="btn-clear-cart" class="btn btn-ghost-sm">Clear</button>
+              </div>
+              <div id="cart-items" class="cart-items-list"></div>
+              <div class="cart-totals">
+                <div class="cart-row">
+                  <span>Subtotal</span>
+                  <span id="cart-subtotal" class="tabular-nums">Rs. 0</span>
+                </div>
+                <div class="cart-row">
+                  <span id="cart-discount-label">Member Discount (0%)</span>
+                  <span id="cart-discount" class="tabular-nums text-success">- Rs. 0</span>
+                </div>
+                <div class="cart-row cart-row-total">
+                  <span>Total Payable</span>
+                  <strong id="cart-total" class="tabular-nums">Rs. 0</strong>
+                </div>
+                <button type="button" id="btn-checkout-cart" class="btn btn-primary btn-full" disabled>
+                  Checkout &amp; Print Invoice
+                </button>
+              </div>
+            </aside>
+          </div>
+        </section>
+
+        <!-- SECTION: PHARMACIST SUPPLIER & INVENTORY PORTAL -->
+        <section id="section-inventory" class="portal-section hidden">
+          <div class="section-header">
+            <div>
+              <h2>Pharmacist Supplier &amp; Inventory Portal</h2>
+              <p>Manage wholesale costs, retail pricing, stock quantities, and automated purchase ledger entries.</p>
+            </div>
+            <div class="toolbar-controls">
+              <input
+                type="search"
+                id="inventory-search"
+                class="input-compact"
+                placeholder="Search medicine or supplier..."
+                aria-label="Search inventory"
+              />
+              <div class="segmented-tabs segmented-tabs-sm" id="inventory-filter-tabs">
+                <button type="button" class="segmented-tab is-active" data-inv-filter="ALL">All Items</button>
+                <button type="button" class="segmented-tab" data-inv-filter="LOW">Low Stock (&lt; 10)</button>
+                <button type="button" class="segmented-tab" data-inv-filter="OUT">Out of Stock</button>
+              </div>
+              <button type="button" id="btn-add-medicine" class="btn btn-primary">
+                + Add New Product
+              </button>
+            </div>
+          </div>
+
+          <div class="kpi-grid kpi-grid-compact">
+            <article class="kpi-card">
+              <span class="kpi-label">Active SKUs</span>
+              <strong id="inv-kpi-skus" class="kpi-value tabular-nums">0</strong>
+            </article>
+            <article class="kpi-card">
+              <span class="kpi-label">Total Units in Stock</span>
+              <strong id="inv-kpi-units" class="kpi-value tabular-nums">0</strong>
+            </article>
+            <article class="kpi-card">
+              <span class="kpi-label">Low Stock Alerts (&lt; 10)</span>
+              <strong id="inv-kpi-low" class="kpi-value tabular-nums text-warning">0</strong>
+            </article>
+            <article class="kpi-card">
+              <span class="kpi-label">Retail Stock Value</span>
+              <strong id="inv-kpi-value" class="kpi-value tabular-nums">Rs. 0</strong>
+            </article>
+          </div>
+
+          <div class="panel-card">
+            <div class="table-scroll">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Medicine / Product</th>
+                    <th>Supplier</th>
+                    <th class="text-right">Wholesale Cost</th>
+                    <th class="text-right">Retail Price</th>
+                    <th class="text-right">Stock</th>
+                    <th>Status</th>
+                    <th class="text-right">Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="inventory-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION: ADMIN CLINIC BRANDING SETTINGS -->
+        <section id="section-clinic-branding" class="portal-section hidden">
+          <div class="section-header">
+            <div>
+              <h2>Clinic Branding &amp; Theme Settings</h2>
+              <p>Customize the primary brand color applied globally across all staff, doctor, pharmacist, and patient portals.</p>
+            </div>
+          </div>
+
+          <div class="branding-layout">
+            <div class="panel-card">
+              <div class="panel-header-row">
+                <div>
+                  <h3>Primary Brand Color</h3>
+                  <p class="text-muted-sm">Choose a curated clinical palette or pick any custom color. Changes save to your encrypted clinic database.</p>
+                </div>
+              </div>
+
+              <div>
+                <p class="branding-group-label">Clinical Presets</p>
+                <div id="branding-preset-grid" class="preset-swatches-grid"></div>
+              </div>
+
+              <div class="color-picker-row">
+                <div class="form-group">
+                  <label for="brand-color-picker">Custom Color Picker</label>
+                  <input id="brand-color-picker" type="color" value="#0f766e" class="color-input-native" />
+                </div>
+                <div class="form-group">
+                  <label for="brand-color-hex">Hex Code</label>
+                  <input id="brand-color-hex" type="text" value="#0f766e" maxlength="7" class="mono" placeholder="#0f766e" />
+                </div>
+              </div>
+
+              <div class="branding-actions">
+                <button type="button" id="btn-save-branding" class="btn btn-primary">
+                  Save &amp; Apply Brand Theme
+                </button>
+                <button type="button" id="btn-reset-branding" class="btn btn-outline">
+                  Reset to Default (#0F766E)
+                </button>
+              </div>
+            </div>
+
+            <div class="panel-card branding-preview-card">
+              <div class="panel-header-row">
+                <div>
+                  <h3>Live Portal Theme Preview</h3>
+                  <p class="text-muted-sm">Preview how buttons, active navigation, and clinic identity accents appear across the portal.</p>
+                </div>
+              </div>
+
+              <div class="preview-surface">
+                <div class="brand-lockup">
+                  <div class="brand-mark" aria-hidden="true">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M12 5v14M5 12h14" />
+                    </svg>
+                  </div>
+                  <div>
+                    <div class="preview-clinic-title">Danial-Medical-Center</div>
+                    <div class="text-muted-sm">Community Healthcare Clinic &amp; Pharmacy</div>
+                  </div>
+                </div>
+
+                <div class="preview-nav-sample">
+                  <span class="nav-link is-active">Active Section</span>
+                  <span class="nav-link">Doctors Directory</span>
+                  <span class="nav-link">Pharmacy</span>
+                </div>
+
+                <div class="preview-controls-row">
+                  <button type="button" class="btn btn-primary btn-sm" tabindex="-1">Primary Action Button</button>
+                  <button type="button" class="btn btn-ghost-sm" tabindex="-1">Secondary Link</button>
+                </div>
+
+                <div class="inline-alert inline-alert-info">
+                  Active Brand Color: <strong id="branding-active-hex" class="mono">#0F766E</strong> · Automatic contrast &amp; hover tint computed.
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION: PATIENT PERSONALIZED HEALTH TREND ANALYTICS -->
+        <section id="section-patient-health" class="portal-section hidden">
+          <div class="section-header">
+            <div>
+              <h2>Personal Health Trend &amp; Medication Analytics</h2>
+              <p>Historical wellness trajectory derived from your consultation notes, clinical diagnoses, and prescribed medication frequency.</p>
+            </div>
+          </div>
+
+          <div class="kpi-grid">
+            <article class="kpi-card">
+              <span class="kpi-label">Total Consultations</span>
+              <strong id="patient-kpi-visits" class="kpi-value tabular-nums">0</strong>
+              <span id="patient-kpi-visits-meta" class="kpi-meta tabular-nums">0 completed</span>
+            </article>
+            <article class="kpi-card">
+              <span class="kpi-label">Prescribed Medicines Logged</span>
+              <strong id="patient-kpi-meds" class="kpi-value tabular-nums">0</strong>
+              <span id="patient-kpi-meds-meta" class="kpi-meta tabular-nums">0 unique items</span>
+            </article>
+            <article class="kpi-card">
+              <span class="kpi-label">Latest Health Trend Index</span>
+              <strong id="patient-kpi-score" class="kpi-value tabular-nums">—</strong>
+              <span id="patient-kpi-score-meta" class="kpi-meta">No visits recorded</span>
+            </article>
+            <article class="kpi-card">
+              <span class="kpi-label">Most Frequent Medication</span>
+              <strong id="patient-kpi-top-med" class="kpi-value kpi-value-sm">—</strong>
+              <span id="patient-kpi-top-med-meta" class="kpi-meta tabular-nums">0 prescriptions</span>
+            </article>
+          </div>
+
+          <div class="panel-card" id="patient-med-reminders-panel">
+            <div class="panel-header-row">
+              <div>
+                <h3>Medication Reminders</h3>
+                <p class="text-muted-sm">Enable alerts to receive a browser notification or local badge alert at your scheduled medication times.</p>
+              </div>
+              <div class="med-reminders-header-controls">
+                <label class="switch-control" for="toggle-med-reminders">
+                  <input type="checkbox" id="toggle-med-reminders" role="switch" aria-checked="false" />
+                  <span class="switch-track" aria-hidden="true">
+                    <span class="switch-thumb"></span>
+                  </span>
+                  <span id="med-reminders-toggle-label" class="switch-label">Reminders Off</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="med-reminders-status-bar">
+              <span id="med-reminder-permission-text" class="text-muted-sm">
+                Toggle reminders on to receive scheduled dose alerts.
+              </span>
+              <div class="toolbar-controls">
+                <button type="button" id="btn-import-rx-reminders" class="btn btn-outline btn-sm">
+                  Import from E-Rx
+                </button>
+                <button type="button" id="btn-test-med-reminder" class="btn btn-secondary btn-sm">
+                  Test Alert Now
+                </button>
+              </div>
+            </div>
+
+            <form id="med-reminder-form" class="med-reminder-form-row" novalidate>
+              <div class="form-group">
+                <label for="rem-med-name">Medication Name</label>
+                <input id="rem-med-name" type="text" placeholder="e.g. Tab Augmentin 625mg" required />
+              </div>
+              <div class="form-group">
+                <label for="rem-med-dosage">Dosage / Note</label>
+                <input id="rem-med-dosage" type="text" placeholder="e.g. 1 tab after meal" />
+              </div>
+              <div class="form-group">
+                <label for="rem-med-time">Scheduled Time</label>
+                <input id="rem-med-time" type="time" required />
+              </div>
+              <div class="form-group med-reminder-submit-wrap">
+                <button type="submit" class="btn btn-primary">Add Reminder</button>
+              </div>
+            </form>
+
+            <div id="med-reminders-list" class="med-reminders-list"></div>
+          </div>
+
+          <div class="panel-card chart-panel">
+            <div class="panel-header-row">
+              <div>
+                <h3>Historical Health Trend Chart (Canvas API)</h3>
+                <p class="text-muted-sm">Tracks your estimated Wellness Index (0–100) alongside prescribed medication count across consultation dates.</p>
+              </div>
+              <div class="chart-legend">
+                <span class="legend-item"><span class="legend-line-swatch"></span>Health Trend Index (0–100)</span>
+                <span class="legend-item"><span class="legend-swatch swatch-cost"></span>Prescribed Meds / Visit</span>
+              </div>
+            </div>
+            <div class="canvas-wrapper">
+              <canvas id="patient-health-canvas" aria-label="Patient historical health trend and medication frequency chart"></canvas>
+            </div>
+          </div>
+
+          <div class="health-breakdown-grid">
+            <div class="panel-card">
+              <div class="panel-header-row">
+                <div>
+                  <h3>Prescribed Medication Frequency</h3>
+                  <p class="text-muted-sm">Cumulative prescription appearances from your doctor-issued E-Prescriptions.</p>
+                </div>
+              </div>
+              <div id="patient-med-frequency" class="med-freq-list"></div>
+            </div>
+
+            <div class="panel-card">
+              <div class="panel-header-row">
+                <div>
+                  <h3>Consultation Notes &amp; Clinical Timeline</h3>
+                  <p class="text-muted-sm">Chronological summary of symptoms, diagnoses, and physician advice.</p>
+                </div>
+              </div>
+              <div id="patient-clinical-timeline" class="clinical-timeline-list"></div>
+            </div>
+          </div>
+
+          <div class="panel-card bmi-tracker-panel" id="patient-bmi-panel">
+            <div class="panel-header-row">
+              <div>
+                <h3>Body Mass Index (BMI) Tracker</h3>
+                <p class="text-muted-sm">Record height and weight measurements over time and monitor your BMI trajectory against the healthy clinical band.</p>
+              </div>
+              <div class="chart-legend">
+                <span class="legend-item"><span class="legend-line-swatch"></span>BMI Trend (kg/m&sup2;)</span>
+                <span class="legend-item"><span class="bmi-legend-band"></span>Healthy Range (18.5&ndash;24.9)</span>
+              </div>
+            </div>
+
+            <div class="bmi-summary-strip">
+              <div class="bmi-summary-item">
+                <span class="bmi-summary-label">Latest BMI</span>
+                <strong class="bmi-summary-value tabular-nums" id="bmi-latest-value">&mdash;</strong>
+                <span class="bmi-summary-meta" id="bmi-latest-date">No entries recorded</span>
+              </div>
+              <div class="bmi-summary-item">
+                <span class="bmi-summary-label">Clinical Classification</span>
+                <strong class="bmi-summary-value" id="bmi-category-value">&mdash;</strong>
+                <span class="bmi-summary-meta tabular-nums" id="bmi-height-weight-meta">Height &amp; weight pending</span>
+              </div>
+              <div class="bmi-summary-item">
+                <span class="bmi-summary-label">Weight Trend</span>
+                <strong class="bmi-summary-value tabular-nums" id="bmi-weight-delta">&mdash;</strong>
+                <span class="bmi-summary-meta tabular-nums" id="bmi-records-count">0 measurements logged</span>
+              </div>
+            </div>
+
+            <form id="bmi-entry-form" class="bmi-form-row" novalidate>
+              <div class="form-group">
+                <label for="bmi-height-cm">Height (cm)</label>
+                <input id="bmi-height-cm" type="number" min="50" max="260" step="0.1" placeholder="e.g. 163" required />
+              </div>
+              <div class="form-group">
+                <label for="bmi-weight-kg">Weight (kg)</label>
+                <input id="bmi-weight-kg" type="number" min="10" max="400" step="0.1" placeholder="e.g. 61.5" required />
+              </div>
+              <div class="form-group">
+                <label for="bmi-date">Measurement Date</label>
+                <input id="bmi-date" type="date" required />
+              </div>
+              <div class="form-group bmi-preview-group">
+                <span class="bmi-preview-caption">Calculated BMI</span>
+                <div id="bmi-live-preview" class="bmi-live-preview tabular-nums">Enter height &amp; weight</div>
+              </div>
+              <div class="form-group bmi-submit-wrap">
+                <button type="submit" class="btn btn-primary">Record Measurement</button>
+              </div>
+            </form>
+
+            <div class="canvas-wrapper canvas-wrapper-sm">
+              <canvas id="patient-bmi-canvas" aria-label="Patient Body Mass Index (BMI) secondary trend line chart"></canvas>
+            </div>
+
+            <div id="patient-bmi-history" class="bmi-history-wrap"></div>
+          </div>
+
+          <div class="panel-card vitals-logger-panel" id="patient-vitals-panel">
+            <div class="panel-header-row">
+              <div>
+                <h3>Patient Vitals Logger (Blood Pressure &amp; Heart Rate)</h3>
+                <p class="text-muted-sm">Manually log Systolic/Diastolic Blood Pressure and Heart Rate (BPM) readings to track cardiovascular trends.</p>
+              </div>
+              <div class="chart-legend">
+                <span class="legend-item"><span class="vitals-legend-swatch swatch-sys"></span>Systolic BP (mmHg)</span>
+                <span class="legend-item"><span class="vitals-legend-swatch swatch-dia"></span>Diastolic BP (mmHg)</span>
+                <span class="legend-item"><span class="vitals-legend-swatch swatch-hr"></span>Heart Rate (BPM)</span>
+              </div>
+            </div>
+
+            <div class="vitals-summary-strip">
+              <div class="bmi-summary-item">
+                <span class="bmi-summary-label">Latest Blood Pressure</span>
+                <strong class="bmi-summary-value tabular-nums" id="vitals-latest-bp">&mdash;</strong>
+                <span class="bmi-summary-meta" id="vitals-latest-bp-meta">No readings logged</span>
+              </div>
+              <div class="bmi-summary-item">
+                <span class="bmi-summary-label">Latest Heart Rate</span>
+                <strong class="bmi-summary-value tabular-nums" id="vitals-latest-hr">&mdash;</strong>
+                <span class="bmi-summary-meta" id="vitals-latest-hr-meta">Pulse status pending</span>
+              </div>
+              <div class="bmi-summary-item">
+                <span class="bmi-summary-label">Recorded Averages</span>
+                <strong class="bmi-summary-value tabular-nums" id="vitals-avg-summary">&mdash;</strong>
+                <span class="bmi-summary-meta tabular-nums" id="vitals-records-count">0 readings logged</span>
+              </div>
+            </div>
+
+            <form id="vitals-entry-form" class="vitals-form-grid" novalidate>
+              <div class="form-group">
+                <label for="vitals-systolic">Systolic (mmHg)</label>
+                <input id="vitals-systolic" type="number" min="60" max="260" step="1" placeholder="e.g. 120" required />
+              </div>
+              <div class="form-group">
+                <label for="vitals-diastolic">Diastolic (mmHg)</label>
+                <input id="vitals-diastolic" type="number" min="30" max="160" step="1" placeholder="e.g. 80" required />
+              </div>
+              <div class="form-group">
+                <label for="vitals-heart-rate">Heart Rate (BPM)</label>
+                <input id="vitals-heart-rate" type="number" min="30" max="220" step="1" placeholder="e.g. 72" required />
+              </div>
+              <div class="form-group">
+                <label for="vitals-date">Date</label>
+                <input id="vitals-date" type="date" required />
+              </div>
+              <div class="form-group">
+                <label for="vitals-time">Time</label>
+                <input id="vitals-time" type="time" />
+              </div>
+              <div class="form-group vitals-note-group">
+                <label for="vitals-note">Context / Note</label>
+                <input id="vitals-note" type="text" placeholder="e.g. Morning resting check" />
+              </div>
+              <div class="form-group bmi-preview-group vitals-preview-group">
+                <span class="bmi-preview-caption">Reading Preview</span>
+                <div id="vitals-live-preview" class="bmi-live-preview tabular-nums">Enter BP &amp; BPM</div>
+              </div>
+              <div class="form-group bmi-submit-wrap vitals-submit-wrap">
+                <button type="submit" class="btn btn-primary">Log Vitals</button>
+              </div>
+            </form>
+
+            <div class="canvas-wrapper canvas-wrapper-sm">
+              <canvas id="patient-vitals-canvas" aria-label="Patient blood pressure and heart rate secondary trend line chart"></canvas>
+            </div>
+
+            <div id="patient-vitals-history" class="vitals-history-wrap"></div>
+          </div>
+
+          <div class="panel-card" id="patient-documents-panel">
+            <div class="panel-header-row">
+              <div>
+                <h3>Scanned Paper Documents &amp; Historical Lab Reports</h3>
+                <p class="text-muted-sm">Capture paper lab results or past prescriptions using your device camera, or upload an image/PDF scan.</p>
+              </div>
+              <div class="toolbar-controls">
+                <button type="button" id="btn-open-camera-scan" class="btn btn-primary btn-sm">
+                  Scan with Device Camera
+                </button>
+                <button type="button" id="btn-upload-report-file" class="btn btn-outline btn-sm">
+                  Upload File / Photo
+                </button>
+              </div>
+            </div>
+            <div id="patient-documents-list" class="documents-grid"></div>
+          </div>
+
+          <button
+            type="button"
+            id="btn-print-full-records"
+            class="btn btn-primary floating-print-btn no-print"
+            aria-label="Print full patient health records and generate PDF report"
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 6 2 18 2 18 9" />
+              <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
+              <rect x="6" y="14" width="12" height="8" />
+            </svg>
+            <span>Print Full Records</span>
+          </button>
+        </section>
+      </main>
+    </div>
+
+    <!-- HIDDEN FILE INPUT FOR .clinicdb UPLOAD -->
+    <input type="file" id="clinicdb-file-input" accept=".clinicdb,text/plain" class="hidden" />
+
+    <!-- MODAL: ADD / EDIT SPECIALIST DOCTOR -->
+    <div id="modal-doctor" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-doctor-title">
+      <div class="modal-dialog">
+        <div class="modal-header">
+          <h3 id="modal-doctor-title">Add Specialist Doctor</h3>
+          <button type="button" class="btn-icon-close" data-close-modal="modal-doctor" aria-label="Close modal">&times;</button>
+        </div>
+        <form id="doctor-form" class="modal-body" novalidate>
+          <input type="hidden" id="doc-id" />
+          <div class="form-group">
+            <label for="doc-name">Full Name</label>
+            <input id="doc-name" type="text" placeholder="e.g. Dr. Nadia Qureshi" required />
+          </div>
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="doc-degree">Medical Degree</label>
+              <input id="doc-degree" type="text" placeholder="e.g. MBBS, FCPS (Cardiology)" required />
+            </div>
+            <div class="form-group">
+              <label for="doc-specialty">Area of Expertise / Specialty</label>
+              <input id="doc-specialty" type="text" placeholder="e.g. Cardiology" required />
+            </div>
+          </div>
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="doc-experience">Years of Experience</label>
+              <input id="doc-experience" type="number" min="0" max="70" placeholder="e.g. 12" required />
+            </div>
+            <div class="form-group">
+              <label for="doc-fee">Consultation Fee (Rs.)</label>
+              <input id="doc-fee" type="number" min="100" step="50" placeholder="e.g. 2500" required />
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-outline" data-close-modal="modal-doctor">Cancel</button>
+            <button type="submit" class="btn btn-primary">Save Specialist Profile</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- MODAL: ADD / EDIT MEDICINE PRODUCT -->
+    <div id="modal-medicine" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-medicine-title">
+      <div class="modal-dialog">
+        <div class="modal-header">
+          <h3 id="modal-medicine-title">Add New Medicine / Product</h3>
+          <button type="button" class="btn-icon-close" data-close-modal="modal-medicine" aria-label="Close modal">&times;</button>
+        </div>
+        <form id="medicine-form" class="modal-body" novalidate>
+          <input type="hidden" id="med-id" />
+          <div class="form-group">
+            <label for="med-name">Medicine / Product Name</label>
+            <input id="med-name" type="text" placeholder="e.g. Augmentin 625mg (14s)" required />
+          </div>
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="med-category">Category</label>
+              <select id="med-category" required>
+                <option value="Pain & Fever">Pain &amp; Fever</option>
+                <option value="Antibiotics">Antibiotics</option>
+                <option value="Chronic Care">Chronic Care</option>
+                <option value="Vitamins & First Aid">Vitamins &amp; First Aid</option>
+                <option value="Medical Devices">Medical Devices</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="med-supplier">Supplier / Distributor</label>
+              <input id="med-supplier" type="text" placeholder="e.g. Margalla Pharma Distributors" required />
+            </div>
+          </div>
+          <div class="form-row-3">
+            <div class="form-group">
+              <label for="med-wholesale">Wholesale Cost (Rs.)</label>
+              <input id="med-wholesale" type="number" min="1" step="1" placeholder="e.g. 320" required />
+            </div>
+            <div class="form-group">
+              <label for="med-retail">Retail Price (Rs.)</label>
+              <input id="med-retail" type="number" min="1" step="1" placeholder="e.g. 450" required />
+            </div>
+            <div class="form-group" id="med-initial-stock-group">
+              <label for="med-stock">Initial Stock Qty</label>
+              <input id="med-stock" type="number" min="0" step="1" placeholder="e.g. 25" required />
+            </div>
+          </div>
+          <p id="med-expense-preview" class="form-hint"></p>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-outline" data-close-modal="modal-medicine">Cancel</button>
+            <button type="submit" class="btn btn-primary">Save Product</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- MODAL: RESTOCK INVENTORY -->
+    <div id="modal-restock" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-restock-title">
+      <div class="modal-dialog modal-dialog-sm">
+        <div class="modal-header">
+          <h3 id="modal-restock-title">Restock Inventory</h3>
+          <button type="button" class="btn-icon-close" data-close-modal="modal-restock" aria-label="Close modal">&times;</button>
+        </div>
+        <form id="restock-form" class="modal-body" novalidate>
+          <input type="hidden" id="restock-med-id" />
+          <p class="restock-target">Item: <strong id="restock-med-name"></strong> (Current stock: <span id="restock-current-qty" class="tabular-nums"></span>)</p>
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="restock-qty">Quantity to Add</label>
+              <input id="restock-qty" type="number" min="1" step="1" value="20" required />
+            </div>
+            <div class="form-group">
+              <label for="restock-cost">Wholesale Unit Cost (Rs.)</label>
+              <input id="restock-cost" type="number" min="1" step="1" required />
+            </div>
+          </div>
+          <div class="inline-alert inline-alert-info">
+            Total Purchase Expense to be recorded in ledger: <strong id="restock-total-cost" class="tabular-nums">Rs. 0</strong>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-outline" data-close-modal="modal-restock">Cancel</button>
+            <button type="submit" class="btn btn-primary">Confirm Restock &amp; Log Purchase</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- MODAL: E-PRESCRIPTION & DIAGNOSIS -->
+    <div id="modal-prescription" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-rx-title">
+      <div class="modal-dialog">
+        <div class="modal-header">
+          <h3 id="modal-rx-title">Digital Diagnosis &amp; E-Prescription</h3>
+          <button type="button" class="btn-icon-close" data-close-modal="modal-prescription" aria-label="Close modal">&times;</button>
+        </div>
+        <form id="prescription-form" class="modal-body" novalidate>
+          <input type="hidden" id="rx-appt-id" />
+          <div class="rx-patient-banner" id="rx-patient-summary"></div>
+          <div class="form-group">
+            <label for="rx-diagnosis">Clinical Diagnosis</label>
+            <input id="rx-diagnosis" type="text" placeholder="e.g. Acute Upper Respiratory Tract Infection" required />
+          </div>
+          <div class="form-group">
+            <label for="rx-medications">Prescribed Medicines &amp; Dosage</label>
+            <textarea
+              id="rx-medications"
+              rows="4"
+              placeholder="1. Tab Augmentin 625mg — 1 tab twice daily for 5 days&#10;2. Tab Panadol 500mg — 1 tab SOS for fever"
+              required
+            ></textarea>
+          </div>
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="rx-notes">Physician Advice / Lab Orders</label>
+              <input id="rx-notes" type="text" placeholder="e.g. Warm fluids, CBC if fever persists" />
+            </div>
+            <div class="form-group">
+              <label for="rx-followup">Follow-Up Date</label>
+              <input id="rx-followup" type="date" />
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-outline" data-close-modal="modal-prescription">Cancel</button>
+            <button type="submit" class="btn btn-primary">Save E-Prescription &amp; Mark Completed</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- MODAL: PRINTABLE DIGITAL INVOICE / E-PRESCRIPTION -->
+    <div id="modal-print" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-print-title">
+      <div class="modal-dialog modal-dialog-lg">
+        <div class="modal-header no-print">
+          <h3 id="modal-print-title">Digital Receipt &amp; Clinical Document</h3>
+          <button type="button" class="btn-icon-close" data-close-modal="modal-print" aria-label="Close modal">&times;</button>
+        </div>
+        <div id="printable-document" class="printable-sheet"></div>
+        <div class="modal-footer no-print">
+          <button type="button" class="btn btn-outline" data-close-modal="modal-print">Close</button>
+          <button type="button" id="btn-trigger-print" class="btn btn-primary">Print / Save as PDF</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODAL: SIMULATED WHATSAPP REMINDER -->
+    <div id="modal-whatsapp" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-wa-title">
+      <div class="modal-dialog modal-dialog-sm">
+        <div class="modal-header">
+          <h3 id="modal-wa-title">WhatsApp Appointment Reminder</h3>
+          <button type="button" class="btn-icon-close" data-close-modal="modal-whatsapp" aria-label="Close modal">&times;</button>
+        </div>
+        <div class="modal-body">
+          <p class="text-muted-sm">Simulated outbound WhatsApp notification preview (works offline without external APIs):</p>
+          <div class="wa-preview-box">
+            <div class="wa-recipient">To: <strong id="wa-recipient-phone"></strong></div>
+            <pre id="wa-message-body" class="wa-message-text"></pre>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" id="btn-copy-wa" class="btn btn-outline">Copy Message</button>
+          <button type="button" id="btn-send-wa" class="btn btn-primary">Send Simulated Reminder</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODAL: CAMERA DOCUMENT SCAN & LAB REPORT UPLOAD -->
+    <div id="modal-document-scan" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-doc-scan-title">
+      <div class="modal-dialog modal-dialog-lg">
+        <div class="modal-header">
+          <h3 id="modal-doc-scan-title">Scan Lab Report or Paper Document</h3>
+          <button type="button" class="btn-icon-close" data-close-modal="modal-document-scan" aria-label="Close modal">&times;</button>
+        </div>
+        <form id="document-scan-form" class="modal-body" novalidate>
+          <input type="file" id="doc-scan-file-input" accept="image/*,application/pdf" capture="environment" class="hidden" />
+
+          <div id="camera-status-alert" class="inline-alert inline-alert-info hidden"></div>
+
+          <div class="camera-stage">
+            <video id="camera-stream-video" class="camera-video hidden" autoplay playsinline muted></video>
+            <img id="doc-scan-preview-img" class="camera-preview-img hidden" alt="Captured document preview" />
+            <div id="doc-scan-preview-pdf" class="camera-pdf-preview hidden">
+              <strong id="doc-scan-pdf-name">Report.pdf</strong>
+              <span class="text-muted-sm">PDF document ready to attach to your health history.</span>
+            </div>
+            <div id="camera-empty-stage" class="camera-empty-stage">
+              <p class="text-muted-sm">Start your device camera or choose an image / PDF file from your device.</p>
+            </div>
+          </div>
+
+          <div class="camera-controls-bar">
+            <button type="button" id="btn-start-camera" class="btn btn-secondary btn-sm">Start Camera</button>
+            <button type="button" id="btn-capture-photo" class="btn btn-primary btn-sm hidden">Capture Photo</button>
+            <button type="button" id="btn-retake-photo" class="btn btn-outline btn-sm hidden">Retake Photo</button>
+            <button type="button" id="btn-pick-doc-file" class="btn btn-outline btn-sm">Choose Image / PDF File</button>
+          </div>
+
+          <div class="form-row-3">
+            <div class="form-group">
+              <label for="doc-scan-title">Document Title</label>
+              <input id="doc-scan-title" type="text" placeholder="e.g. Complete Blood Count (CBC)" required />
+            </div>
+            <div class="form-group">
+              <label for="doc-scan-category">Document Type</label>
+              <select id="doc-scan-category" required>
+                <option value="Lab Report">Lab Report</option>
+                <option value="Scanned Paper Prescription">Scanned Paper Prescription</option>
+                <option value="Imaging / Diagnostic">Imaging / Diagnostic</option>
+                <option value="Discharge Summary">Discharge Summary</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="doc-scan-date">Report Date</label>
+              <input id="doc-scan-date" type="date" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="doc-scan-notes">Clinical Notes / Key Findings (Optional)</label>
+            <input id="doc-scan-notes" type="text" placeholder="e.g. Hemoglobin 12.8 g/dL, normal WBC count" />
+          </div>
+
+          <div class="modal-footer">
+            <button type="button" class="btn btn-outline" data-close-modal="modal-document-scan">Cancel</button>
+            <button type="submit" id="btn-save-scanned-doc" class="btn btn-primary" disabled>
+              Save to Health Records
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>
+>>>>>>> 4f7a75d13c23d87fcd36c69f0d28526b11b01553

@@ -6929,6 +6929,7 @@
 
   document.addEventListener("DOMContentLoaded", init);
 })();
+<<<<<<< HEAD
 /* =========================================================
      15. DARK MODE, CUSTOM MEDICAL CURSOR, EMAIL OTP RESET & CALLS
      ========================================================= */
@@ -7037,3 +7038,5 @@
     closeModal("modal-forgot-password");
     showToast("Password updated! You can now sign in with your new password.", "success");
   }
+=======
+>>>>>>> 4f7a75d13c23d87fcd36c69f0d28526b11b01553
